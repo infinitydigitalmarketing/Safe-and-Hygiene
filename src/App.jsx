@@ -10,7 +10,7 @@ import "./App.css";
 function App() {
   return (
     <main>
-      {/* HEADER - DESIGN UNCHANGED */}
+      {/* HEADER */}
       <header className="navbar">
         <div className="brand">
           <img
@@ -48,16 +48,25 @@ function App() {
         </button>
       </header>
 
-      {/* PREMIUM HERO BANNER */}
+      {/* HERO BANNER */}
       <section className="hero" id="home">
+
         <img
           src="/images/hero-banner.png"
-          alt="Safe and Hygiene Floor Cleaner - Rose, Jasmine and Lemon"
+          alt="Safe and Hygiene Floor Cleaner"
           className="hero-banner-image"
           fetchPriority="high"
         />
-      </section>
 
+        {/* CLICKABLE SHOP NOW OVERLAY */}
+        <a
+          href="#shop"
+          className="hero-shop-click"
+          aria-label="Shop Now"
+          title="Shop Now"
+        ></a>
+
+      </section>
     </main>
   );
 }

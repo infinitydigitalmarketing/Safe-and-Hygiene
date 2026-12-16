@@ -18,9 +18,7 @@ body {
   overflow-x: hidden;
 }
 
-/* =========================
-   HEADER - UNCHANGED
-========================= */
+/* HEADER */
 
 .navbar {
   height: 76px;
@@ -151,9 +149,7 @@ body {
   font-weight: 700;
 }
 
-/* =========================
-   HERO BANNER
-========================= */
+/* HERO BANNER */
 
 .hero {
   width: 100%;
@@ -172,12 +168,29 @@ body {
   object-position: center;
 }
 
-/* =========================
-   TABLET
-========================= */
+/* INVISIBLE CLICKABLE SHOP BUTTON */
+
+.hero-shop-click {
+  position: absolute;
+  z-index: 5;
+  left: 14.5%;
+  top: 83%;
+  width: 15.5%;
+  height: 13%;
+  display: block;
+  cursor: pointer;
+  border-radius: 40px;
+  background: transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hero-shop-click:hover {
+  background: #ffffff12;
+}
+
+/* TABLET */
 
 @media (max-width: 1050px) {
-
   .navbar {
     gap: 13px;
     padding: 0 2%;
@@ -202,15 +215,11 @@ body {
   .search-box {
     width: 125px;
   }
-
 }
 
-/* =========================
-   MOBILE
-========================= */
+/* MOBILE */
 
 @media (max-width: 760px) {
-
   .navbar {
     height: 65px;
     padding: 0 15px;
@@ -245,14 +254,17 @@ body {
     height: auto;
   }
 
+  .hero-shop-click {
+    left: 14.5%;
+    top: 83%;
+    width: 15.5%;
+    height: 13%;
+  }
 }
 
-/* =========================
-   SMALL MOBILE
-========================= */
+/* SMALL MOBILE */
 
 @media (max-width: 390px) {
-
   .company-logo {
     width: 105px;
   }
@@ -268,5 +280,4 @@ body {
   .search-box {
     width: 100px;
   }
-
 }
