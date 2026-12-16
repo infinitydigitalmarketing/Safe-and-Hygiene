@@ -3,24 +3,14 @@ import React from "react";
 import {
   Search,
   ShoppingCart,
-  ChevronDown,
-  ArrowRight,
-  Sparkles,
-  ShieldCheck,
-  Home,
-  Crown
+  ChevronDown
 } from "lucide-react";
 import "./App.css";
-
-const products = [
-  { name: "Rose", image: "/images/rose.webp", className: "rose" },
-  { name: "Jasmine", image: "/images/jasmine.webp", className: "jasmine" },
-  { name: "Lemon", image: "/images/lemon.webp", className: "lemon" }
-];
 
 function App() {
   return (
     <main>
+      {/* HEADER - DESIGN UNCHANGED */}
       <header className="navbar">
         <div className="brand">
           <img
@@ -58,76 +48,16 @@ function App() {
         </button>
       </header>
 
+      {/* PREMIUM HERO BANNER */}
       <section className="hero" id="home">
-        <div className="hero-background"></div>
-
-        <div className="hero-content">
-          <div className="eyebrow">
-            <span></span>
-            CLEANER HOME. HEALTHIER FAMILY.
-            <span></span>
-          </div>
-
-          <h1>
-            Safe & Hygiene
-            <br />
-            Floor Cleaner
-          </h1>
-
-          <p className="hero-subtitle">
-            Powerful Cleaning. Long-Lasting Freshness.
-          </p>
-
-          <div className="features">
-            <div className="feature">
-              <div className="feature-icon"><Sparkles /></div>
-              <span>Deep<br />Clean</span>
-            </div>
-
-            <div className="feature">
-              <div className="feature-icon"><ShieldCheck /></div>
-              <span>Safe for<br />Family</span>
-            </div>
-
-            <div className="feature">
-              <div className="feature-icon"><Home /></div>
-              <span>Long-Lasting<br />Fragrance</span>
-            </div>
-          </div>
-
-          <a href="#shop" className="shop-button">
-            Shop Now <ArrowRight size={20} />
-          </a>
-        </div>
-
-        <div className="hero-products">
-          <div className="premium-badge">
-            <Crown size={29} />
-            <strong>Premium<br />Quality</strong>
-            <div className="stars">★★★★★</div>
-          </div>
-
-          <div className="bottle-stage">
-            {products.map((product) => (
-              <div
-                className={`hero-bottle ${product.className}`}
-                key={product.name}
-              >
-                <img
-                  src={product.image}
-                  alt={`${product.name} Safe and Hygiene Floor Cleaner`}
-                />
-              </div>
-            ))}
-          </div>
-
-          <div className="fresh-tag">
-            A Fresher Home
-            <br />
-            Starts Here...
-          </div>
-        </div>
+        <img
+          src="/images/hero-banner.png"
+          alt="Safe and Hygiene Floor Cleaner - Rose, Jasmine and Lemon"
+          className="hero-banner-image"
+          fetchPriority="high"
+        />
       </section>
+
     </main>
   );
 }
