@@ -13,21 +13,16 @@ html {
 
 body {
   font-family: 'Poppins', sans-serif;
-  background: #ffffff;
+  background: #fff;
   color: #290747;
 }
 
-/* NAVBAR */
+/* HEADER */
 
 .navbar {
-  height: 70px;
+  height: 76px;
   width: 100%;
-  background: linear-gradient(
-    100deg,
-    #26003d,
-    #350052,
-    #210034
-  );
+  background: #29003f;
   display: flex;
   align-items: center;
   padding: 0 3.2%;
@@ -49,6 +44,7 @@ body {
   height: 55px;
   object-fit: contain;
   display: block;
+  background: transparent;
 }
 
 .brand-divider {
@@ -64,6 +60,7 @@ body {
   object-fit: contain;
   display: block;
   flex-shrink: 0;
+  background: transparent;
 }
 
 .navigation {
@@ -76,14 +73,14 @@ body {
 
 .navigation a {
   text-decoration: none;
-  color: #ffffff;
+  color: white;
   font-size: 12px;
   font-weight: 500;
   white-space: nowrap;
   display: flex;
   align-items: center;
   gap: 4px;
-  transition: 0.25s;
+  transition: .25s;
 }
 
 .navigation a:hover {
@@ -92,11 +89,7 @@ body {
 
 .navigation .active {
   color: #24003d;
-  background: linear-gradient(
-    120deg,
-    #ffe17b,
-    #f5b82d
-  );
+  background: linear-gradient(120deg, #ffe17b, #f5b82d);
   padding: 10px 22px;
   border-radius: 30px;
   font-weight: 700;
@@ -121,9 +114,9 @@ body {
   outline: none;
   color: white;
   width: 100%;
+  min-width: 0;
   font-family: inherit;
   font-size: 10px;
-  min-width: 0;
 }
 
 .search-box input::placeholder {
@@ -155,7 +148,7 @@ body {
   font-weight: 700;
 }
 
-/* HERO SECTION */
+/* HERO */
 
 .hero {
   position: relative;
@@ -169,7 +162,6 @@ body {
 .hero-background {
   position: absolute;
   inset: 0;
-
   background:
     linear-gradient(
       90deg,
@@ -179,8 +171,7 @@ body {
     ),
     url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1800&q=85")
     center / cover no-repeat;
-
-  opacity: 0.9;
+  opacity: .9;
 }
 
 .hero-content {
@@ -209,7 +200,7 @@ body {
 
 .hero-content h1 {
   font-size: clamp(35px, 4.2vw, 58px);
-  line-height: 0.99;
+  line-height: .99;
   letter-spacing: -2px;
   font-weight: 900;
   color: #31004e;
@@ -221,8 +212,6 @@ body {
   margin-top: 12px;
   white-space: nowrap;
 }
-
-/* FEATURES */
 
 .features {
   display: flex;
@@ -262,8 +251,6 @@ body {
   height: 21px;
 }
 
-/* SHOP BUTTON */
-
 .shop-button {
   display: inline-flex;
   align-items: center;
@@ -271,11 +258,7 @@ body {
   gap: 13px;
   margin-top: 14px;
   padding: 12px 33px;
-  background: linear-gradient(
-    120deg,
-    #ffe17b,
-    #f7b900
-  );
+  background: linear-gradient(120deg, #ffe17b, #f7b900);
   border: 1px solid #e8a900;
   border-radius: 35px;
   color: #26003e;
@@ -283,7 +266,7 @@ body {
   font-size: 16px;
   font-weight: 800;
   box-shadow: 0 5px 12px #ad790044;
-  transition: 0.25s;
+  transition: .25s;
 }
 
 .shop-button:hover {
@@ -291,7 +274,7 @@ body {
   box-shadow: 0 9px 18px #ad790055;
 }
 
-/* BOTTLES */
+/* PRODUCT BOTTLES */
 
 .hero-products {
   position: absolute;
@@ -328,7 +311,7 @@ body {
   object-fit: contain;
   mix-blend-mode: multiply;
   filter: drop-shadow(0 9px 7px #42233130);
-  transition: transform 0.35s;
+  transition: transform .35s;
 }
 
 .hero-bottle:hover img {
@@ -477,11 +460,7 @@ body {
 
   .hero-background {
     background:
-      linear-gradient(
-        180deg,
-        #fffaf5ee,
-        #fffaf580
-      ),
+      linear-gradient(180deg, #fffaf5ee, #fffaf580),
       url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000&q=80")
       center / cover no-repeat;
   }
